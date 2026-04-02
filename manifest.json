@@ -1,0 +1,13 @@
+{
+  "name": "ReadoubleStyleExtension",
+  "version": "1.0",
+  "manifest_version": 3,
+  "description": "とりあえずはreadoubleの広告削除",
+  "content_scripts": [
+    {
+      "matches": ["https://readouble.com/*"],
+      "css": ["css/readouble.css"],
+      "all_frames": true
+    }
+  ]
+}

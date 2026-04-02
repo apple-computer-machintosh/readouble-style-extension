@@ -1,0 +1,11 @@
+#topAd {
+  display: none;
+}
+
+#page {
+  max-width: 768px;
+}
+
+.defaultThemeDark {
+  --contentBackColor: #171717;
+}
